@@ -1,7 +1,7 @@
 [[Home]]
 
 # Official Ploopy Kit Assembly
-[[Ploopy Thumb Kit Assembly]]
+[[Ploopy Thumb Trackball Kit Assembly]]
 
 # Appendices
 [[Appendix A: Printed circuit boards]]
