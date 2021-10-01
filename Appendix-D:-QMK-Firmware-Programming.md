@@ -49,7 +49,7 @@ For more details on building QMK firmware in general, see the [QMK firmware guid
 Putting the Ploopy Thumb Trackball into bootloader mode is very easy.
 
 1. Unplug it from your computer.
-2. Hold the "forward" button. This is the button just to the left of the ball, closest to the USB-C port.
+2. Hold the "forward" button. This is the button closest to the USB-C port.
 3. While holding the forward button, plug the Ploopy Thumb Trackball into your computer. If you're using QMK Toolbox, it should show up in the console. If using `dmesg`, it'll show up as an Atmel DFU device.
 
 And that's it. While plugged in this way, the Ploopy Thumb Trackball will accept new firmware.
