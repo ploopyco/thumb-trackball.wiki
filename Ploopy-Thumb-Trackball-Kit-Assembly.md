@@ -1,4 +1,3 @@
-
 # BEFORE YOU DO ANYTHING, READ THIS FIRST.
 
 **Do not flash new firmware until you've verified that the electronics are all working.**
@@ -9,8 +8,7 @@ Once you've verified that it all works, you can flash new firmware.
 
 ## Main Instructions
 
-**TODO top-down of all parts in the kit**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX6y6kfSydgQLM4SOkchoZPLuj5J3T633_TZHaW1xbUKlmO7sn2nfZk6D2rN2DZAhd8VZJwt1YlClxfhORWPrs4sloWpRtW8ldCtQxk3HUE-vX0emg2FMdoilQa2V-E3huBVYqE9xugXmW8NUm5RNf2=w1163-h775-no?authuser=0)
 In this section, you'll go over how to build a Thumb Trackball from the official Ploopy Thumb Trackball kit.
 
 Note that some of these pictures were taken at different times, so they may show a bit of inconsistency in between steps.
@@ -43,7 +41,7 @@ Most of the time, it can be removed using your fingers. If you find a bit of sup
 
 ## Step 3: Prepare the PCB for soldering
 
-**TODO PCB with PMW unsoldered**
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWZ5_2spHuzjjVjddekpC580Vb7oObMuGuQc9Iw3xKBdtFRlgN8Gvv3I_sb9TkNlDHXtZMQSsL8GNr2F8tlL0COHIx_VBLxi-pxhaJ7_Ywu9esZm96sREV6IQOn-mw0tT5wqK7YOdOhNllR6E2J7Edp=w1163-h775-no?authuser=0)
 
 Prepare the following components:
 
@@ -58,7 +56,7 @@ The PMW-3360 chip will come in a small piece of foam. Go ahead and remove it now
 
 ## Step 4: Solder PMW-3360 sensor to printed circuit board
 
-**TODO photo of closeup of PMW, showing orientation of chip**
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXz76zSEUhvos0w_kEso1UwVr0Xhg9cuMlFHFUsodefMWlr1Ej0Rf1XrGfSWProIvqXkYu0Kwb-HNSuBtnD1hoBaNZLqX41jHsgjhvE3gfRjpi17_k7baXNKCgF44tBnrrc1E_PhDF9xabrmWALLTKr=w1163-h775-no?authuser=0)
 
 Before soldering:
 - **MAKE SURE THAT THE PMW-3360 IS ORIENTED CORRECTLY BEFORE YOU SOLDER IT!** This is a really easy step to mess up, so *CHECK IT TWICE!*
@@ -68,22 +66,19 @@ Before soldering:
 
 ## Step 5: Remove the tab of kapton tape on the PMW-3360
 
-**TODO photo of exposed sensor, no kapton tape**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX8z7rY0qBQxMvbE1og1wsSnOPJXDoYxp2PD_oQ-zjUcD2Bx4J5YwUKgtvjnKd6iqlcttM28SZGnClviDP_6KsIwHCfFxylev-TJhUt2vZXH-zlVjpjdgNmr7TV-udLdj_bFgqvsd0R7w30DuLi2YTo=w1163-h775-no?authuser=0)
 - Try to do this in a dust-free environment.
 - Check your solder joints during this step to ensure that they are good.
 
 ## Step 6: Attach the optic to the PMW-3360
 
-**TODO photo of the optic attached**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWYGDj-kG1WAH60ptYbekXrjJ9fEwhLUo29fAu7cBIWlDkxXIpCzVGHUzFDyiYjPlz7RXFW8wbdED7K4cn17DvuZ3lUCvTLC8lXUFRcrf71cjzckSOQGfiL19ZtMzed2yIUd3v_xxdkUYP1M_9w05ya=w1163-h775-no?authuser=0)
 - Orient the optic correctly before insertion. It should **NOT** require any force to insert fully; if it does, remove it and check the orientation before trying again.
 - Set your soldering iron's temperature to around 500F or 260C. Find the small posts that are poking through the PMW-3360 chip. Using the flat side of your soldering iron, squish them flat. You're trying to make them bow out (kind of like a mushroom) so that the optic stays in place.
 
 ## Step 7: Remove the small tab in the PCB
 
-**TODO photo of tab removed from PCB**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUy9sqPTTtTUGZCThlPDDAbSNeJyO7JIeWuvX8V99bJsTOFt0ANCasR8mLemPGoyHOSzJvDZnN3Rh55lGtmAuiSBEOEvWEmwAkf_I_VVy_8VfreFyhfw_UneCQ8fe8_UkS5AvaGyyOOeKtYXbAIMwxl=w1163-h775-no?authuser=0)
 - You can use a pair of pliers to remove the tab.
 - Alternatively, gently bend the PCB with your fingers close to the tab; the tab should snap off.
 - Be careful! These sorts of tabs will cause little bits of fiberglass to go everywhere. These bits of fiberglass are very hard to see, but they are not good for you. Try removing the tab while holding the PCB over a garbage can.
@@ -91,8 +86,7 @@ Before soldering:
 
 ## Step 8: Prepare the Base
 
-**TODO photo of all the following components**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLW6dwhc6W5WDK3TsrNf-dt2I2jldobkzI6xf3LAvxOXSXgH2GuknNtMLJEyxMuj9h_5G6HsIYrkp8yq5z4rRSrM5-GwWeKvEL8cZWztPfrEPIVnawTSXnvm5JLKMfy8Qg3U6EBqxbViXRL-3RGG63wU=w1163-h775-no?authuser=0)
 Prepare the following components:
 
 - Base
@@ -106,27 +100,23 @@ Prepare the following components:
 
 ## Step 9: Assemble the Scroll Wheel
 
-**TODO photo of assembled scroll wheel**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXJ357D5z2vnGE3tNR3oN7vjlpUzFlHgN4fIMWiA5LlAaEHJkdQhlS85gFGTbQzmnjsy9U1ndKZdvJ-4A4meSR0-960fk16pNerLS1HG9b7n4ix3CAdokFmJ-zm2vbwdcs8FDng4lpx_ybVie3q2fCF=w1163-h775-no?authuser=0)
 - Place the O-rings onto the Scroll Wheel. The O-rings are very strong and should not break during this step, even if you're quite rough with them.
 
 ## Step 10: Move Scroll Wheel to correct position on metal dowel pin
 
-**TODO photo scroll wheel assembled with scroll wheel holder and scroll wheel spring**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXz0C3boyUldfz8AylX2UDh3jXYIBHDdds8C6hr03UURSfkE8-D3SgVhU-CuYYk2ICiXv3IUDxvb5kFhuG11BtI0l6_XdOlcueW_NoH_1QGxk63WRbT_-hWz-O7CKmzNPyxVGQgttb6SScz6hCC34nl=w1163-h775-no?authuser=0)
 - You'll need to use the Scroll Wheel Holder and the Scroll Wheel Spring for this step.
 - Slide the Scroll Wheel into the Scroll Wheel Holder and the Scroll Wheel Spring.
 - Seat the Scroll Wheel in the center of the Scroll Wheel Holder and the Scroll Wheel Spring.
 - After you're finished, put the Scroll Wheel and Scroll Wheel Spring to the side for now.
 
-## Step 11: Insert the Scroll Wheel Wolder into the Base
+## Step 11: Insert the Scroll Wheel Holder into the Base
 
-**TODO photo of this**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUDRBsjqLsUX3bAnBhQOOai6DL9zl7ZZn9wQ6ERyd4oIOg92rLKLpvsVE8PS8xv8_RpnxkGaAPhzQzy8oOi6aazxcg4w41OdV74LUV6m5hjJ8jRdxotv3r8p8DCql3OJOmoVe8I7SC9NptTo77NJ7Si=w1163-h775-no?authuser=0)
 ## Step 12: Clamp the Scroll Wheel to the printed circuit board
 
-**TODO photo of scroll wheel clamped to PCB**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX47MoNDoE-L9WBv_3hCJollGr-TRGyQXA0llwjo5LLM6Wd985JAX54AQ7shqyhQ0MmC9g88FMIu41t97iByMUImQxoFOAG7Pkmx3J5gNkuREvhp6ptmIH77hy-A0fIfgSxXOIcMGaIcMBnv2wvMeTd=w1163-h775-no?authuser=0)
 - Manoeuvre the Scroll Wheel Spring through the hole in the middle of the PCB.
 - Slide the scroll wheel spring "sideways" until it's flush with the side of the hole in the PCB. At this point, the Scroll Wheel Spring should be in contact with one of the switches as well as the underside of the PCB.
 - After, attach the Scroll Wheel to the Scroll Wheel Spring. There should be enough slack in the assembly so that you don't have to bend any of the plastic parts.
@@ -135,38 +125,32 @@ Prepare the following components:
 
 ## Step 13: Place the printed circuit board onto the Base
 
-**TODO photo of printed circuit board placed onto Base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXn6CMqZPissTqo2fGrEPH3sbDFfvb3TDOdIwDAMeGIMkQzKd2nZtZyWdatKKVQ-Pr9itgIiy5cYhwJ0yBkdZCYg0C2tyLykR27aqTkrLhDMHKnk5nhfGyvVr9m6eH1qfa_dPAPJBPG7M69WPDhrsm2=w1163-h775-no?authuser=0)
 - **DON'T** push the Scroll Wheel into the Scroll Wheel Holder yet.
 - **DON'T** screw the PCB down.
 - Place the printed circuit board onto the Base. That's it.
 
 ## Step 14: Bend the flexible arm of the printed circuit board into place
 
-**TODO photo of PCB bent into Base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUDA5zFD4w-IALhlCnnvdbgpxuu7myKau-i4Mo39Zi1PmelMosRZA1o3djYv5BpzI9NFKg_XLm96A4Xy1xNnNRP6zij_IHT33hvC8Po5sLRzcQ1x_mzxVaMqKl10YnTf5ja_qW7Y1v9afcH0svSWxTx=w1163-h775-no?authuser=0)
 - Gently but firmly bend the flexible arm and push the arm into the slot in the Base.
 - In order to tell if the flexible arm has been pushed in far enough, check the alignment of the optic with the Base. The Base should be in contact with the optic.
 - Hold the PCB down until the end of the next step, as it will probably pop out of the Base if you do not.
 
 ## Step 15: Screw down one corner of the printed circuit board
 
-**TODO photo of one screw being screwed into Base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXZoVBENk0eA6_sYuCWIvZJ4r2LTwmckHtsKkws6v-EK-VOrybifO-zQ8rWUbi3aWMRKcx6E4Pked_f2PkSE5Utp1Nv64qGV6cb9sRvpPvs8BYNTakH14ncsM1f6r1w5aF9-G7ef9TyydQj5Nm47Fsl=w1163-h775-no?authuser=0)
 ## Step 16: Slide the Scroll Wheel into the Scroll Wheel Holder
 
-**TODO photo of scroll wheel holder being pulled**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX1K-ii3lVQiLvE4MHRQWGmyxZWcVQcUVOPAUKuWK0VlcW482wzjMlp2NvbRJzb3WKUewNpfxY1ZczTnT60EED5UEJ9Xofm5aJ8AYo-yDvNbSuvXUTe_ml9pu0XfhAfA1HKgA3sIj7XPAeDC2Zxd82E=w1163-h775-no?authuser=0)
 - Don't **push** the Scroll Wheel down into the Scroll Wheel Holder. Instead, use the slack in the assembly to pull the Scroll Wheel Holder away from the Scroll Wheel Spring, and then gently slide the Scroll Wheel into the Scroll Wheel Holder.
 
 ## Step 17: Insert the other two screws into the printed circuit board
 
-**TODO photo of all screws being inserted into PCB**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVCtHyZmXb9mUcAIDWFcXdu8fdwpWr74yrtnxcM6ZP4LkI-TxZDMth0nDSG-TouFdtSRuXLQFAxABRZQ-Zu-FbVcsiWoaIpafmeMV92nbJjymRqjtVYh9Qaes1ssnv2_ZSUdshcCWjKPW3BBLoS2n2g=w1163-h775-no?authuser=0)
 ## Step 18: Prepare the Top and the Buttons
 
-**TODO photo of Base, Top, and Small Buttons**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWzu2VN1KlKEfgwe2e12PWpcuaG79tHrPk5G2YbMDEFYZHwQhIwso0uzCGiYS_j-SJ32_96WyyGv_O-GAb7mKBOykQ96q6zMiud7ohwF5B-Lh1vyFWZdwAIYBfQHPGLKcE5nRO0iIbn3oxRPTgMotPl=w1163-h775-no?authuser=0)
 Prepare the following components:
 
 - Base assembly
@@ -178,37 +162,32 @@ Prepare the following components:
 
 ## Step 19: Screw the Top to the Base
 
-**TODO photo of Top being screwed to Base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVbx3wRxh0D2zB4Xt8Sxy6yI1ViAK0SEx8gIhLfMAmAbgUk-8LzObhVJbqdwQU9tCIZZxUvKdBE3dna0ElCDXINm_LepolGLB0i68HU4uuibFet3ixeLzjHfkAiXBeQA6Z3yWzlgQ9HdaYf-kRXf2BO=w1163-h775-no?authuser=0)
 - Refer to the photo to see which holes must be screwed down now.
 
 ## Step 20: Screw down the Small Buttons
 
-**TODO photo of small buttons being screwed to base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXE4KejOUimSyNaOVq_TGyol9dgDwZzxn4xsitvDgsU83N2M_MQWWhCb874iwfJIkfYSD63d3uxrPDezn92Edf_Cm9jErJ_9D0I26AjSGnX50Ea6yzTvzGXxWow4JyC5ZkkjayGda6jbwezSSHHlQGo=w1163-h775-no?authuser=0)
 - This step is tricky.
 - The Small Buttons have to be aligned with the Top manually as the screw is being inserted.
 - As you tighten the screw, check to ensure that the Small Buttons line up correctly with the Top. This will ensure that they do not interfere with the Big Buttons.
 
 ## Step 21: Adjust the Small Buttons click force
 
-**TODO buttons being pulled upwards**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWiudGKfC_YXaKmi7YLZ4LLXR-Yf8qr1UYUszi5IU-UIR5Hw3ILxW4kJGKyBq6bkcSROU5X4XJ8AaCBCRLIjgDNzCJeDrEsoiOBsCzPw4Z0Itu4gxml7YtikbhpxSkLRexaBCeXnCmCm4CuArj61B8f=w1163-h775-no?authuser=0)
 - The Small Buttons that come with the kit may be positioned too "low", meaning that they are constantly depressing the switches.
 - If this is the case, gently pull the Small Buttons upwards, bending the plastic as you do so.
 - If you bend the Small Buttons too far or break them, there should be a spare set in the kit.
 
 ## Step 22: Screw down the Big Buttons
 
-**TODO photo of big buttons being screwed to base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUJ0sbOx_1OfxfEpdvvtygrg0VZwunmGP1-Req_L4IdOe3WI_RYlFlbqg8qA0MOrNCjxaJth3g-19rIiIz-gdKLf6lRmWwqae8ayvs24pKWccnTOdbCSOTDfNe1iccXWf6833WzTyTVXasSeOemv5pE=w1163-h775-no?authuser=0)
 - It can be a bit tricky to get the Big Buttons into the Base, so try not to bend them out of place during insertion.
 - It might help to insert one of the screws partway, then insert the second all the way, followed by finishing the first screw.
 
 ## Step 23: Place friction pads onto Base
 
-**TODO photo of friction pads on base**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWdwGguzlLCHuHj1B6GFSzphUKdlHoKOZr4_ifsmvADm6ZvrWNhjK_TkA0PXkq5fUqr85lgROTk_XmKkrrxYe4dSmuCJS-zd4Sd3eblCg-I9xPi2nuBZfQKmYKTMOKOPmmhYtjINY1z-RZU5w9wspcz=w1163-h775-no?authuser=0)
 - Find the four small, shallow holes on the Base. You will be placing the friction pads over these small holes in the next step.
 - The placement is not too important, so do your best, and don't worry too much about it.
 
@@ -242,8 +221,7 @@ At the end, all of your bearings should look like this.
 
 ## Step 29: Insert the ball
 
-**TODO photo of thumb with ball**
-
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXF35D3c_LNLnaDICbFHZUMUzRTwMVlpzDU2h1Zjlfki0XgKMslRSTw4i_e5I_ryWua0hl02WTJGM8oGjsCZ4ykeSifcZZfiO9Cj-GcIcRpDlu1iL_5mtLcsChhF4PMpVXrc5I01RoHnItUm0GQUf2v=w1163-h775-no?authuser=0)
 ## Step 30: Verify that the Ploopy Thumb Trackball is working correctly
 
 Plug the trackball into your computer. The buttons should be clicking, and if you move the ball, it should move the cursor.
