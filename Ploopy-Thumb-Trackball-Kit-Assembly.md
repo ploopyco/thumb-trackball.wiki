@@ -73,8 +73,10 @@ Before soldering:
 ## Step 6: Attach the optic to the PMW-3360
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWYGDj-kG1WAH60ptYbekXrjJ9fEwhLUo29fAu7cBIWlDkxXIpCzVGHUzFDyiYjPlz7RXFW8wbdED7K4cn17DvuZ3lUCvTLC8lXUFRcrf71cjzckSOQGfiL19ZtMzed2yIUd3v_xxdkUYP1M_9w05ya=w1163-h775-no?authuser=0)
+
 - Orient the optic correctly before insertion. It should **NOT** require any force to insert fully; if it does, remove it and check the orientation before trying again.
-- Set your soldering iron's temperature to around 500F or 260C. Find the small posts that are poking through the PMW-3360 chip. Using the flat side of your soldering iron, squish them flat. You're trying to make them bow out (kind of like a mushroom) so that the optic stays in place.
+- *This isn't necessary*, but if you want, you can permanently attach the optic to the sensor. To do so, set your soldering iron's temperature to around 500F or 260C. Find the small posts that are poking through the PMW-3360 chip. Using the flat side of your soldering iron, squish them flat. You're trying to make them bow out (kind of like a mushroom) so that the optic stays in place.
+- If you don't attach the optic to the sensor, it's not a big deal. It might pop out during the assembly, but once everything is assembled, it is held in place and won't move.
 
 ## Step 7: Remove the small tab in the PCB
 
