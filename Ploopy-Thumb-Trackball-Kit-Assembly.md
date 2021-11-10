@@ -104,6 +104,7 @@ Prepare the following components:
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXJ357D5z2vnGE3tNR3oN7vjlpUzFlHgN4fIMWiA5LlAaEHJkdQhlS85gFGTbQzmnjsy9U1ndKZdvJ-4A4meSR0-960fk16pNerLS1HG9b7n4ix3CAdokFmJ-zm2vbwdcs8FDng4lpx_ybVie3q2fCF=w1163-h775-no?authuser=0)
 - Place the O-rings onto the Scroll Wheel. The O-rings are very strong and should not break during this step, even if you're quite rough with them.
+- *Check for stringing inside the Scroll Wheel's holes.* "Stringing" is when a 3D-printer deposits extra, stringy plastic during a print. The holes have to be quite clear in order to function correctly. If you see any stringing inside the Scroll Wheel holes, use a toothpick or a pair of tweezers to scoop the excess plastic out.
 
 ## Step 10: Move Scroll Wheel to correct position on metal dowel pin
 
@@ -165,6 +166,8 @@ Prepare the following components:
 ## Step 19: Screw the Top to the Base
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVbx3wRxh0D2zB4Xt8Sxy6yI1ViAK0SEx8gIhLfMAmAbgUk-8LzObhVJbqdwQU9tCIZZxUvKdBE3dna0ElCDXINm_LepolGLB0i68HU4uuibFet3ixeLzjHfkAiXBeQA6Z3yWzlgQ9HdaYf-kRXf2BO=w1163-h775-no?authuser=0)
+
+- *GO VERY, VERY SLOWLY!* If you drive the screws too quickly, there's a chance that the screws will rip apart the screw holes. This could make disassembling the Thumb impossible.
 - Refer to the photo to see which holes must be screwed down now.
 
 ## Step 20: Screw down the Small Buttons
