@@ -151,6 +151,23 @@ Prepare the following components:
 ## Step 17: Insert the other two screws into the printed circuit board
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVCtHyZmXb9mUcAIDWFcXdu8fdwpWr74yrtnxcM6ZP4LkI-TxZDMth0nDSG-TouFdtSRuXLQFAxABRZQ-Zu-FbVcsiWoaIpafmeMV92nbJjymRqjtVYh9Qaes1ssnv2_ZSUdshcCWjKPW3BBLoS2n2g=w1163-h775-no?authuser=0)
+## Step 17-B (OPTIONAL): Adjust middle click force
+
+Take this opportunity to check the click force of the middle click. It should be okay out of the box. However, if it isn't, it can be adjusted now.
+
+**If the click requires too much force**:
+
+Unscrew the PCB from the Base and [squish the Scroll Wheel Spring, as shown in this video](https://imgur.com/Ph6PeSI). You should have a spare in your kit, so don't worry about breaking the Scroll Wheel Spring. However, don't needlessly wail on it, either. **The goal is to oversquish the Scroll Wheel Spring**, since the click force can be adjusted "upwards" once the PCB is reattached to the Base.
+
+Once the Scroll Wheel Spring is noticeably lower than before, reattach it to the PCB and reattach the PCB to the Base. The Scroll Wheel Spring is likely going to be pressing the button down; this is fine. [Gently pull the Scroll Wheel upwards, as shown in this video](https://imgur.com/vywAzNz).
+
+You can always keep pulling the Scroll Wheel upwards, but if you pull it too much and need to squish it back down, you'll have to unattach the PCB from the Base, so go slowly!
+
+**If the Scroll Wheel Spring is permanently squishing the switch, causing the middle click to be unresponsive**:
+
+[Gently pull the Scroll Wheel upwards, as shown in this video](https://imgur.com/vywAzNz). You can always keep pulling the Scroll Wheel upwards, but if you pull it too much and need to squish it back down, you'll have to unattach the PCB from the Base, so go slowly!
+
+
 ## Step 18: Prepare the Top and the Buttons
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWzu2VN1KlKEfgwe2e12PWpcuaG79tHrPk5G2YbMDEFYZHwQhIwso0uzCGiYS_j-SJ32_96WyyGv_O-GAb7mKBOykQ96q6zMiud7ohwF5B-Lh1vyFWZdwAIYBfQHPGLKcE5nRO0iIbn3oxRPTgMotPl=w1163-h775-no?authuser=0)
@@ -176,6 +193,8 @@ Prepare the following components:
 - This step is tricky.
 - The Small Buttons have to be aligned with the Top manually as the screw is being inserted.
 - As you tighten the screw, check to ensure that the Small Buttons line up correctly with the Top. This will ensure that they do not interfere with the Big Buttons.
+- If you're having difficulty inserting the screw into the Small Buttons, try driving the screw into the Little Buttons directly (instead of through the Base). That should help loosen up the hole.
+- [See this video for an example of how to install these buttons](https://imgur.com/cIBJ8HN).
 
 ## Step 21: Adjust the Small Buttons click force
 
@@ -188,6 +207,7 @@ Prepare the following components:
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUJ0sbOx_1OfxfEpdvvtygrg0VZwunmGP1-Req_L4IdOe3WI_RYlFlbqg8qA0MOrNCjxaJth3g-19rIiIz-gdKLf6lRmWwqae8ayvs24pKWccnTOdbCSOTDfNe1iccXWf6833WzTyTVXasSeOemv5pE=w1163-h775-no?authuser=0)
 - It can be a bit tricky to get the Big Buttons into the Base, so try not to bend them out of place during insertion.
+- [Here's a video showing how to insert the Big Buttons](https://imgur.com/UkSgBKs).
 - It might help to insert one of the screws partway, then insert the second all the way, followed by finishing the first screw.
 
 ## Step 23: Place friction pads onto Base
