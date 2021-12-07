@@ -251,6 +251,8 @@ At the end, all of your bearings should look like this.
 
 Plug the trackball into your computer. The buttons should be clicking, and if you move the ball, it should move the cursor.
 
+Note that the bottom-left button (just below the "Back" button) is the DPI switch. It cycles between 1200, 1600, and 2400 DPI.
+
 ## Step 31: Spin the ball to break in the bearings
 
 The bearings are a bit scratchy when they're new. To prevent them from jumping around during initial use, spin the ball with some Latin dance vigour for about three minutes. That should be enough to break them in.
