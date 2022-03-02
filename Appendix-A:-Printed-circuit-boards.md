@@ -1,7 +1,7 @@
 # Buying boards from us
 Getting the Ploopy Thumb Trackball boards made can be complex, and expensive, especially if you only need one set. [That's why we sell kits with everything you need to build a Ploopy Thumb Trackball](https://ploopy.co/product-category/trackball/thumb/). Here's why that's great for you:
 
-**TODO photo of PBC**
+![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX47MoNDoE-L9WBv_3hCJollGr-TRGyQXA0llwjo5LLM6Wd985JAX54AQ7shqyhQ0MmC9g88FMIu41t97iByMUImQxoFOAG7Pkmx3J5gNkuREvhp6ptmIH77hy-A0fIfgSxXOIcMGaIcMBnv2wvMeTd=w1163-h775-no?authuser=0)
 
 - You get a PCB with all components soldered
 - The firmware is already programmed on the microcontroller, so you won't have to program it
