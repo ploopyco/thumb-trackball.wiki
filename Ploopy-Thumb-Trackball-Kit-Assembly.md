@@ -1,3 +1,4 @@
+
 # BEFORE YOU DO ANYTHING, READ THIS FIRST.
 
 **Do not flash new firmware until you've verified that the electronics are all working.**
@@ -112,46 +113,46 @@ Prepare the following components:
 - You'll need to use the Scroll Wheel Holder and the Scroll Wheel Spring for this step.
 - Slide the Scroll Wheel into the Scroll Wheel Holder and the Scroll Wheel Spring.
 - Seat the Scroll Wheel in the center of the Scroll Wheel Holder and the Scroll Wheel Spring.
-- After you're finished, put the Scroll Wheel and Scroll Wheel Spring to the side for now.
+- After you're finished, pull the Scroll Wheel Spring off.
 
-## Step 11: Insert the Scroll Wheel Holder into the Base
+## Step 11: Affix the Scroll Wheel to the PCB
 
-![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUDRBsjqLsUX3bAnBhQOOai6DL9zl7ZZn9wQ6ERyd4oIOg92rLKLpvsVE8PS8xv8_RpnxkGaAPhzQzy8oOi6aazxcg4w41OdV74LUV6m5hjJ8jRdxotv3r8p8DCql3OJOmoVe8I7SC9NptTo77NJ7Si=w1163-h775-no?authuser=0)
-## Step 12: Clamp the Scroll Wheel to the printed circuit board
+[This step is fairly complex; here's a video of how to accomplish this](https://imgur.com/a/mcY5COt).
 
-![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX47MoNDoE-L9WBv_3hCJollGr-TRGyQXA0llwjo5LLM6Wd985JAX54AQ7shqyhQ0MmC9g88FMIu41t97iByMUImQxoFOAG7Pkmx3J5gNkuREvhp6ptmIH77hy-A0fIfgSxXOIcMGaIcMBnv2wvMeTd=w1163-h775-no?authuser=0)
-- Manoeuvre the Scroll Wheel Spring through the hole in the middle of the PCB.
-- Slide the scroll wheel spring "sideways" until it's flush with the side of the hole in the PCB. At this point, the Scroll Wheel Spring should be in contact with one of the switches as well as the underside of the PCB.
-- After, attach the Scroll Wheel to the Scroll Wheel Spring. There should be enough slack in the assembly so that you don't have to bend any of the plastic parts.
+1. Slide the Scroll Wheel Spring onto the PCB. Make sure that it's hovering over the correct switch.
+2. Slide the Scroll Wheel/Scroll Wheel Fixed Mount assembly onto the PCB. You'll have to do this at an odd angle, but if you do it correctly, it won't contact the Scroll Wheel Spring as you slide it onto the PCB.
+3. Slide the Scroll Wheel Spring onto the dowel pin of the Scroll Wheel. You'll have to bend the Scroll Wheel Spring quite far in order to accomplish this; try to bend it as little as possible. If you screw it up, though, there should be a spare in your kit.
+
+You're done this step.
 
 ## STOP! Read the next step fully before proceeding.
 
-## Step 13: Place the printed circuit board onto the Base
+## Step 12: Place the printed circuit board onto the Base
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXn6CMqZPissTqo2fGrEPH3sbDFfvb3TDOdIwDAMeGIMkQzKd2nZtZyWdatKKVQ-Pr9itgIiy5cYhwJ0yBkdZCYg0C2tyLykR27aqTkrLhDMHKnk5nhfGyvVr9m6eH1qfa_dPAPJBPG7M69WPDhrsm2=w1163-h775-no?authuser=0)
 - **DON'T** push the Scroll Wheel into the Scroll Wheel Holder yet.
 - **DON'T** screw the PCB down.
 - Place the printed circuit board onto the Base. That's it.
 
-## Step 14: Bend the flexible arm of the printed circuit board into place
+## Step 13: Bend the flexible arm of the printed circuit board into place
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUDA5zFD4w-IALhlCnnvdbgpxuu7myKau-i4Mo39Zi1PmelMosRZA1o3djYv5BpzI9NFKg_XLm96A4Xy1xNnNRP6zij_IHT33hvC8Po5sLRzcQ1x_mzxVaMqKl10YnTf5ja_qW7Y1v9afcH0svSWxTx=w1163-h775-no?authuser=0)
 - Gently but firmly bend the flexible arm and push the arm into the slot in the Base.
 - In order to tell if the flexible arm has been pushed in far enough, check the alignment of the optic with the Base. The Base should be in contact with the optic.
 - Hold the PCB down until the end of the next step, as it will probably pop out of the Base if you do not.
 
-## Step 15: Screw down one corner of the printed circuit board
+## Step 14: Screw down one corner of the printed circuit board
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXZoVBENk0eA6_sYuCWIvZJ4r2LTwmckHtsKkws6v-EK-VOrybifO-zQ8rWUbi3aWMRKcx6E4Pked_f2PkSE5Utp1Nv64qGV6cb9sRvpPvs8BYNTakH14ncsM1f6r1w5aF9-G7ef9TyydQj5Nm47Fsl=w1163-h775-no?authuser=0)
-## Step 16: Slide the Scroll Wheel into the Scroll Wheel Holder
+## Step 15: Slide the Scroll Wheel into the Scroll Wheel Holder
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX1K-ii3lVQiLvE4MHRQWGmyxZWcVQcUVOPAUKuWK0VlcW482wzjMlp2NvbRJzb3WKUewNpfxY1ZczTnT60EED5UEJ9Xofm5aJ8AYo-yDvNbSuvXUTe_ml9pu0XfhAfA1HKgA3sIj7XPAeDC2Zxd82E=w1163-h775-no?authuser=0)
 - Don't **push** the Scroll Wheel down into the Scroll Wheel Holder. Instead, use the slack in the assembly to pull the Scroll Wheel Holder away from the Scroll Wheel Spring, and then gently slide the Scroll Wheel into the Scroll Wheel Holder.
 
-## Step 17: Insert the other two screws into the printed circuit board
+## Step 16: Insert the other two screws into the printed circuit board
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVCtHyZmXb9mUcAIDWFcXdu8fdwpWr74yrtnxcM6ZP4LkI-TxZDMth0nDSG-TouFdtSRuXLQFAxABRZQ-Zu-FbVcsiWoaIpafmeMV92nbJjymRqjtVYh9Qaes1ssnv2_ZSUdshcCWjKPW3BBLoS2n2g=w1163-h775-no?authuser=0)
-## Step 17-B (OPTIONAL): Adjust middle click force
+## Step 16-B (OPTIONAL): Adjust middle click force
 
 Take this opportunity to check the click force of the middle click. It should be okay out of the box. However, if it isn't, it can be adjusted now.
 
@@ -168,7 +169,7 @@ You can always keep pulling the Scroll Wheel upwards, but if you pull it too muc
 [Gently pull the Scroll Wheel upwards, as shown in this video](https://imgur.com/vywAzNz). You can always keep pulling the Scroll Wheel upwards, but if you pull it too much and need to squish it back down, you'll have to unattach the PCB from the Base, so go slowly!
 
 
-## Step 18: Prepare the Top and the Buttons
+## Step 17: Prepare the Top and the Buttons
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWzu2VN1KlKEfgwe2e12PWpcuaG79tHrPk5G2YbMDEFYZHwQhIwso0uzCGiYS_j-SJ32_96WyyGv_O-GAb7mKBOykQ96q6zMiud7ohwF5B-Lh1vyFWZdwAIYBfQHPGLKcE5nRO0iIbn3oxRPTgMotPl=w1163-h775-no?authuser=0)
 Prepare the following components:
@@ -180,14 +181,14 @@ Prepare the following components:
 - Screw x7
 - Friction pad x4
 
-## Step 19: Screw the Top to the Base
+## Step 18: Screw the Top to the Base
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVbx3wRxh0D2zB4Xt8Sxy6yI1ViAK0SEx8gIhLfMAmAbgUk-8LzObhVJbqdwQU9tCIZZxUvKdBE3dna0ElCDXINm_LepolGLB0i68HU4uuibFet3ixeLzjHfkAiXBeQA6Z3yWzlgQ9HdaYf-kRXf2BO=w1163-h775-no?authuser=0)
 
 - *GO VERY, VERY SLOWLY!* If you drive the screws too quickly, there's a chance that the screws will rip apart the screw holes. This could make disassembling the Thumb impossible.
 - Refer to the photo to see which holes must be screwed down now.
 
-## Step 20: Screw down the Small Buttons
+## Step 19: Screw down the Small Buttons
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXE4KejOUimSyNaOVq_TGyol9dgDwZzxn4xsitvDgsU83N2M_MQWWhCb874iwfJIkfYSD63d3uxrPDezn92Edf_Cm9jErJ_9D0I26AjSGnX50Ea6yzTvzGXxWow4JyC5ZkkjayGda6jbwezSSHHlQGo=w1163-h775-no?authuser=0)
 - This step is tricky.
@@ -196,27 +197,27 @@ Prepare the following components:
 - If you're having difficulty inserting the screw into the Small Buttons, try driving the screw into the Little Buttons directly (instead of through the Base). That should help loosen up the hole.
 - [See this video for an example of how to install these buttons](https://imgur.com/cIBJ8HN).
 
-## Step 21: Adjust the Small Buttons click force
+## Step 20: Adjust the Small Buttons click force
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWiudGKfC_YXaKmi7YLZ4LLXR-Yf8qr1UYUszi5IU-UIR5Hw3ILxW4kJGKyBq6bkcSROU5X4XJ8AaCBCRLIjgDNzCJeDrEsoiOBsCzPw4Z0Itu4gxml7YtikbhpxSkLRexaBCeXnCmCm4CuArj61B8f=w1163-h775-no?authuser=0)
 - The Small Buttons that come with the kit may be positioned too "low", meaning that they are constantly depressing the switches.
 - If this is the case, gently pull the Small Buttons upwards, bending the plastic as you do so.
 - If you bend the Small Buttons too far or break them, there should be a spare set in the kit.
 
-## Step 22: Screw down the Big Buttons
+## Step 21: Screw down the Big Buttons
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLUJ0sbOx_1OfxfEpdvvtygrg0VZwunmGP1-Req_L4IdOe3WI_RYlFlbqg8qA0MOrNCjxaJth3g-19rIiIz-gdKLf6lRmWwqae8ayvs24pKWccnTOdbCSOTDfNe1iccXWf6833WzTyTVXasSeOemv5pE=w1163-h775-no?authuser=0)
 - It can be a bit tricky to get the Big Buttons into the Base, so try not to bend them out of place during insertion.
 - [Here's a video showing how to insert the Big Buttons](https://imgur.com/UkSgBKs).
 - It might help to insert one of the screws partway, then insert the second all the way, followed by finishing the first screw.
 
-## Step 23: Place friction pads onto Base
+## Step 22: Place friction pads onto Base
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWdwGguzlLCHuHj1B6GFSzphUKdlHoKOZr4_ifsmvADm6ZvrWNhjK_TkA0PXkq5fUqr85lgROTk_XmKkrrxYe4dSmuCJS-zd4Sd3eblCg-I9xPi2nuBZfQKmYKTMOKOPmmhYtjINY1z-RZU5w9wspcz=w1163-h775-no?authuser=0)
 - Find the four small, shallow holes on the Base. You will be placing the friction pads over these small holes in the next step.
 - The placement is not too important, so do your best, and don't worry too much about it.
 
-## Step 24: Prepare bearing press jig
+## Step 23: Prepare bearing press jig
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fcHifwU-lceEx1MLBdimwCm6YiIihikVyH3o47rS98Kh0aqGivpEWOL1eh6f2ibLkXw1d3fMRY59Sdsr3q6CPVXu1lPp6L0VYicMQjhEkzmbeZhL7hxrkcK6QJq7s_bKvyd2hAVz7fV529o8yORZbG=s969-no?authuser=0)
 
 Prepare the following components:
@@ -225,41 +226,41 @@ Prepare the following components:
 - Roller Bearing Dowel x3
 - Roller bearing x3
 
-## Step 25: Insert roller bearing and Roller Bearing Dowel into Bearing Press Jig
+## Step 24: Insert roller bearing and Roller Bearing Dowel into Bearing Press Jig
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fRT6fulgpn47hSmfqh7kCG2iNbNzv_x9CD6Zf1nxVRncDQu5ytk1cDuZFMIYnj_wwY0HwsVe3UukCv6-x9x2GiOXHWvwtCeBj57Src-WgTk7csrvDrtiUCFy6ahzs6LfD9mK1mJ34lM7AamE3TEte2=s969-no?authuser=0)
 
-## Step 26: Press the Bearing Press Jig together
+## Step 25: Press the Bearing Press Jig together
 ![](https://lh3.googleusercontent.com/pw/ACtC-3d8_AnAnkjIbIy7z6Q8JS7EZJ8dG0vs0KRHT8hP5Rz-Dxz9qb992tmbLi10SfHgHt7-vNjDeKbpwyhoTiD8J3Tb9qNSTWhlCfKPTFQv-HdQ2HCkcNNwnsLWk5u_mlPgqrjlei9TVceGlfCAmZrfqRcK=s969-no?authuser=0)
 
 This may require a surprising amount of force. Try your best not to bend the Roller Bearing Dowel, but if you do, there should be spares with your kit parts.
 
-## Step 27: Remove bearing from Bearing Press Jig and repeat
+## Step 26: Remove bearing from Bearing Press Jig and repeat
 ![](https://lh3.googleusercontent.com/tDT3xaB105S_s87Qs_729WFTWj3YVGqZBMyM6iDCvnXjb93gdMC2k8QVjuNm4xRo3OSPbs94wE8G5tSKz1lqxZZ5-lh6UbCnuZe-MK3Kw9_pmYj7oO-aeVz_lP5aVHtzvQfxXNqiQHqFckddRPZ7VWgzCURwY6DpRRASEitkvFmKcn7hbTt7kUHNXZXzxy1Q85U6vun5VZ54P84xDU0AASsqPj1Sfo1P1E83_K9xhSASliFd4qUPL03XtejmRMNGbASAVO8zUBVn6qWFMMgayJRpsnYq225TEktqEpgv4raeZYyNVhL2YepfmQtKoReyFExeRNz5oGlZ_1_iae8KhKnmK5ZHMyTMw_sNZxUyghzEZFbSMm4WZmmP96-XFdSv8IPMjv1CdUFhDpP6b1d8i_jpPMLMG0aFzMoRkyX_rh_DVdpG-CoM8lZlMsRwT2vy5H_Mrju9At7a2Vn-8OcLs9hELAUmqgOrlJqwhCLgJIHXSz_XuLG6RlBsJFUvVIGreR_8YOS84lU0DatIqockhYvJ9leT-xbO6w4AAdo6da0DMW818BTXIWRd3CkjlZjSsOjymYaTJSu6U-doglnrrqr51DS-OgIfZyq91sJucVUwqT3Ow5oQNEz3bMi55IMBPmDCaZGBjtPXv2GHKi1JS3S3DLBxBqjAz4_rcqw8JLPRsrGSZZjimy4oNaNOUklme6bmEeaBL7sQ3AkBsnBNFKKWD2uyHxDNFZuQxT66FmiCf3M=w1454-h969-no)
 
 At the end, all of your bearings should look like this.
 
-## Step 28: Insert roller bearings into Top
+## Step 27: Insert roller bearings into Top
 ![](https://lh3.googleusercontent.com/XnP0djOr1WwefBp4rDly1YdNyW2AQhd-coKtscZKv4xwLYQmJh_O-Yihrh0kl4qVAVJzwqvUfclbO-AARVt4Oj-sKAitXEjXrTa9eQkSTTAPYWJnLc7gkS8j-tN1GtmaKbSNINXwkJ6ZZMrajByS7vWSRSjNuC8hHUd_JKAmnY9irJVoUA94iEWYrB4KBVxBaU0esIEXEof3rUggpv_uvVDYDBlDYpmaFRC0tnzvHJRxh-NW0WDAP2H9yjmCHNOmo04t-DF5EK2o4DYGlYeZ-amr1TsrGEmFdWtrc61bnUenfm0Ulv03gWHOZauP4YzcY2UQReYbF-dNYhlvbFwStHIYuEG4NqCsLKivuc42vBo89eCMaUe34BptrLVSyakLd0pp4gIjZql1-fCpfeGk4Gql2eRTs9QVwKzJsBwZdpzvZLcKFdvOpXAkSpD-GL50yMmYE74fzZa5wMb_8JUfeaLCtKLGSdMXIuDj7CgYarGZHs0hIhD-ACPOcFSUXrhXLrK4qHVwiHV3OXJ99RrEamD6_zqgOKKweBi3jInbRoLBHl9HRzRL9QureF2lYC0jbQuoM6jrkkHSKEcjGtVyIJyOfErP4hwQwMo2PbWC-OmimmXa6t3s9LkQxW-vgFXw4GfPPEDDSHsh99zX4VRnrvDOXaqatlAfMJVqVTLfOBUb8dkteuhFbpbdQH0xvRvradtn3gbNgk3ScUEUsCPk_RUCHkUBFVKLJzOjqXzPIXoa03s=w1454-h969-no)
 
 - Ensure that the bearings are pressed all the way into the case. If the bearings aren't seated all the way, there's a good chance that the ball will become badly scratched.
 - Needle nose pliers or some similar tool can be used to ensure that the bearing is fully seated.
 
-## Step 29: Insert the ball
+## Step 28: Insert the ball
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXF35D3c_LNLnaDICbFHZUMUzRTwMVlpzDU2h1Zjlfki0XgKMslRSTw4i_e5I_ryWua0hl02WTJGM8oGjsCZ4ykeSifcZZfiO9Cj-GcIcRpDlu1iL_5mtLcsChhF4PMpVXrc5I01RoHnItUm0GQUf2v=w1163-h775-no?authuser=0)
-## Step 30: Verify that the Ploopy Thumb Trackball is working correctly
+## Step 29: Verify that the Ploopy Thumb Trackball is working correctly
 
 Plug the trackball into your computer. The buttons should be clicking, and if you move the ball, it should move the cursor.
 
 Note that the bottom-left button (just below the "Back" button) is the DPI switch. It cycles between 1200, 1600, and 2400 DPI.
 
-## Step 31: Spin the ball to break in the bearings
+## Step 30: Spin the ball to break in the bearings
 
 The bearings are a bit scratchy when they're new. To prevent them from jumping around during initial use, spin the ball with some Latin dance vigour for about three minutes. That should be enough to break them in.
 
 The bearings will take about a week to become fully broken-in.
 
-## Step 32: All done!
+## Step 31: All done!
 
 Congrats, you finished building the Ploopy Thumb Trackball!
 
