@@ -14,5 +14,7 @@
 
 [[Appendix E: Flashing a Bootloader]]
 
+[[Appendix F: Thumb Top Versions]]
+
 # Legal
 [[GNU Free Documentation License]]
