@@ -1,4 +1,5 @@
 
+
 # BEFORE YOU DO ANYTHING, READ THIS FIRST.
 
 **Do not flash new firmware until you've verified that the electronics are all working.**
@@ -121,7 +122,7 @@ Prepare the following components:
 
 1. Slide the Scroll Wheel Spring onto the PCB. Make sure that it's hovering over the correct switch.
 2. Slide the Scroll Wheel/Scroll Wheel Fixed Mount assembly onto the PCB. You'll have to do this at an odd angle, but if you do it correctly, it won't contact the Scroll Wheel Spring as you slide it onto the PCB.
-3. Slide the Scroll Wheel Spring onto the dowel pin of the Scroll Wheel. You'll have to bend the Scroll Wheel Spring quite far in order to accomplish this; try to bend it as little as possible. If you screw it up, though, there should be a spare in your kit.
+3. Slide the Scroll Wheel Spring onto the dowel pin of the Scroll Wheel. You'll have to bend the Scroll Wheel Spring quite far in order to accomplish this; try to bend it as little as possible.
 
 You're done this step.
 
@@ -158,7 +159,7 @@ Take this opportunity to check the click force of the middle click. It should be
 
 **If the click requires too much force**:
 
-Unscrew the PCB from the Base and [squish the Scroll Wheel Spring, as shown in this video](https://imgur.com/Ph6PeSI). You should have a spare in your kit, so don't worry about breaking the Scroll Wheel Spring. However, don't needlessly wail on it, either. **The goal is to oversquish the Scroll Wheel Spring**, since the click force can be adjusted "upwards" once the PCB is reattached to the Base.
+Unscrew the PCB from the Base and [squish the Scroll Wheel Spring, as shown in this video](https://imgur.com/Ph6PeSI). **The goal is to oversquish the Scroll Wheel Spring**, since the click force can be adjusted "upwards" once the PCB is reattached to the Base.
 
 Once the Scroll Wheel Spring is noticeably lower than before, reattach it to the PCB and reattach the PCB to the Base. The Scroll Wheel Spring is likely going to be pressing the button down; this is fine. [Gently pull the Scroll Wheel upwards, as shown in this video](https://imgur.com/vywAzNz).
 
@@ -202,7 +203,6 @@ Prepare the following components:
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWiudGKfC_YXaKmi7YLZ4LLXR-Yf8qr1UYUszi5IU-UIR5Hw3ILxW4kJGKyBq6bkcSROU5X4XJ8AaCBCRLIjgDNzCJeDrEsoiOBsCzPw4Z0Itu4gxml7YtikbhpxSkLRexaBCeXnCmCm4CuArj61B8f=w1163-h775-no?authuser=0)
 - The Small Buttons that come with the kit may be positioned too "low", meaning that they are constantly depressing the switches.
 - If this is the case, gently pull the Small Buttons upwards, bending the plastic as you do so.
-- If you bend the Small Buttons too far or break them, there should be a spare set in the kit.
 
 ## Step 21: Screw down the Big Buttons
 
